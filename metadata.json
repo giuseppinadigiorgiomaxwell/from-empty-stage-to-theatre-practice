@@ -1,0 +1,6 @@
+{
+  "name": "Stagecraft Conservatory",
+  "description": "An 8-week English theatre conservatory course featuring chaptered interactive video tutorials, five core theatrical skills per weekly lesson, a rehearsal timer and teleprompter, local audio-video self-tape recording, and a persistent practice journal.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
